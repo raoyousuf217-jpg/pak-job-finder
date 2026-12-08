@@ -1,0 +1,6 @@
+{
+  "name": "Pakistan Job Finder",
+  "description": "Your trusted platform for latest government, private, education, and international jobs in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
