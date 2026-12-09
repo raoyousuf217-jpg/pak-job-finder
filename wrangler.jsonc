@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pak-job-finder",
+  "main": "worker.ts",
+  "compatibility_date": "2026-12-09",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "pak-job-finder",
+      "database_id": "11d3be3f-c7b0-41fe-b751-2647bf416e18"
+    }
+  ],
+  "vars": {
+    "ADMIN_EMAIL": "raoyousuf217@gmail.com"
+  }
+}
